@@ -1,0 +1,35 @@
+{
+  "name": "flsa-weighted-overtime-29cfr",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI and pure-JS engine for 29 CFR 778 weighted-average regular-rate overtime, nondiscretionary bonus true-up, and multi-state payroll auditing.",
+  "main": "src/index.js",
+  "bin": {
+    "flsa-weighted-overtime-29cfr": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "flsa",
+    "overtime",
+    "29-cfr-778",
+    "payroll",
+    "weighted-average",
+    "regular-rate",
+    "bonus-trueup",
+    "hr",
+    "cli",
+    "zero-dependency"
+  ],
+  "author": "Maicol Ortiz / Universo MAO AI",
+  "license": "MIT",
+  "homepage": "https://tools.universomaoai.com/tools/flsa-overtime-audit/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/maicolortz/flsa-weighted-overtime-29cfr.git"
+  },
+  "dependencies": {}
+}
